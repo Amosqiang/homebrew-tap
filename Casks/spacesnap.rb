@@ -12,15 +12,23 @@ cask "spacesnap" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "SpaceSnap.app"
   binary "#{appdir}/SpaceSnap.app/Contents/MacOS/spacesnap"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/SpaceSnap.app"],
-                   sudo: false
+  if respond_to?(:postflight_steps)
+    postflight_steps do
+      run "/usr/bin/xattr",
+          args: ["-dr", "com.apple.quarantine", "{{appdir}}/SpaceSnap.app"],
+          must_succeed: false
+    end
+  else
+    postflight do
+      system_command "/usr/bin/xattr",
+                     args: ["-dr", "com.apple.quarantine", "#{appdir}/SpaceSnap.app"],
+                     sudo: false
+    end
   end
 
   zap trash: [
