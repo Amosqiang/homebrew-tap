@@ -1,7 +1,7 @@
 cask "spacemux" do
   on_arm do
-    version "0.4.2"
-    sha256 "d218794b505a4ad1fc28d89be93ddb999982f4681a7df5bde1876bdea4522e3e"
+    version "0.4.3"
+    sha256 "79db15d89add46695777f5684094fdf19d62ce77e5f4e3f8edfc1f4db7b0c4d6"
 
     url "https://github.com/Amosqiang/spacemux/releases/download/v#{version}/Spacemux-v#{version}-arm64.dmg"
   end
