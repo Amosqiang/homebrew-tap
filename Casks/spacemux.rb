@@ -1,13 +1,13 @@
 cask "spacemux" do
   on_arm do
-    version "0.4.3"
-    sha256 "79db15d89add46695777f5684094fdf19d62ce77e5f4e3f8edfc1f4db7b0c4d6"
+    version "0.4.4"
+    sha256 "c1798bc4d37df7be34a2d6a0b3f4ae40cf53e4ad7eb3604c7b0e01b067250a17"
 
     url "https://github.com/Amosqiang/spacemux/releases/download/v#{version}/Spacemux-v#{version}-arm64.dmg"
   end
   on_intel do
-    version "0.4.1"
-    sha256 "285f381d71da8ca09753baa8c2f88124aed4937dfb95cb0cdfeee2f11fe7af7e"
+    version "0.4.4"
+    sha256 "88d69dcd9fac6f996755a128cfa2fa64815aebecc5f1e872fc0493b7b212b800"
 
     url "https://github.com/Amosqiang/spacemux/releases/download/v#{version}/Spacemux-v#{version}-universal.dmg"
   end
