@@ -1,17 +1,8 @@
 cask "spacemux" do
-  on_arm do
-    version "0.4.4"
-    sha256 "c1798bc4d37df7be34a2d6a0b3f4ae40cf53e4ad7eb3604c7b0e01b067250a17"
+  version "0.5.0"
+  sha256 "6da372aca13de3f015dbe9493169838d82e308432f6b5e6927d25c2ae16580ac"
 
-    url "https://github.com/Amosqiang/spacemux/releases/download/v#{version}/Spacemux-v#{version}-arm64.dmg"
-  end
-  on_intel do
-    version "0.4.4"
-    sha256 "88d69dcd9fac6f996755a128cfa2fa64815aebecc5f1e872fc0493b7b212b800"
-
-    url "https://github.com/Amosqiang/spacemux/releases/download/v#{version}/Spacemux-v#{version}-universal.dmg"
-  end
-
+  url "https://github.com/Amosqiang/spacemux/releases/download/v#{version}/Spacemux-v#{version}-universal.dmg"
   name "Spacemux"
   desc "tmux for macOS Desktops — multi-Space sessions, Z-order, snapping & reminders"
   homepage "https://github.com/Amosqiang/spacemux"
