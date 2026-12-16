@@ -1,6 +1,6 @@
 cask "spacemux" do
-  version "0.5.0"
-  sha256 "6da372aca13de3f015dbe9493169838d82e308432f6b5e6927d25c2ae16580ac"
+  version "0.5.1"
+  sha256 "d339ce3d4091612f259970e76d295ee12d8c8c3a3314e0f22860c76765837c70"
 
   url "https://github.com/Amosqiang/spacemux/releases/download/v#{version}/Spacemux-v#{version}-universal.dmg"
   name "Spacemux"
